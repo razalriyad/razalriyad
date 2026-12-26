@@ -1,36 +1,69 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-  <title id="title">Razal Riyad — Designer and Creative Technologist</title>
-  <desc id="desc">An experimental dark interface with cyan waveform, editorial typography, grid lines and CRT scanlines.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d14"/><stop offset=".55" stop-color="#101a27"/><stop offset="1" stop-color="#11101c"/></linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#72f5e4" stop-opacity=".08"/><stop offset=".48" stop-color="#72f5e4"/><stop offset="1" stop-color="#b7a2ff" stop-opacity=".15"/></linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8da6b9" stroke-opacity=".11" stroke-width="1"/></pattern>
-    <pattern id="scan" width="3" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#fff" stroke-opacity=".035"/></pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="420" rx="24" fill="url(#grid)"/>
-  <path d="M0 330H1200M0 90H1200" stroke="#9ab4c8" stroke-opacity=".15"/>
-  <g fill="#a9bdcb" font-family="monospace" font-size="12" letter-spacing="2">
-    <text x="54" y="54">RR / PERSONAL SYSTEMS</text><text x="1146" y="54" text-anchor="end">INDEPENDENT PRACTICE — 2026</text>
-    <text x="54" y="382">DESIGN × TECHNOLOGY × SOUND</text><text x="1146" y="382" text-anchor="end">TRIVANDRUM / INDIA</text>
+<title id="title">Razal Riyad — Animated abstract digital artwork</title>
+<desc id="desc">A dark editorial composition with slowly floating translucent lavender, cyan and cobalt organic forms.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b13"/><stop offset=".55" stop-color="#101522"/><stop offset="1" stop-color="#171126"/></linearGradient>
+  <linearGradient id="lav" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4c8ff"/><stop offset=".42" stop-color="#9b75ff"/><stop offset="1" stop-color="#5142b8"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b5f8ff"/><stop offset=".45" stop-color="#58bde9"/><stop offset="1" stop-color="#4654c9"/></linearGradient>
+  <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd0e8"/><stop offset=".5" stop-color="#c17bd5"/><stop offset="1" stop-color="#6546a4"/></linearGradient>
+  <radialGradient id="shine"><stop stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#b7c7e8" stroke-opacity=".07"/></pattern>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="17"/></filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+</defs>
+<rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+<path d="M0 342H1200" stroke="#c5d4ec" stroke-opacity=".12"/>
+<g font-family="monospace" fill="#b9c5d7" letter-spacing="3">
+  <text x="58" y="58" font-size="13">RR / INDEPENDENT CREATIVE PRACTICE</text>
+  <text x="1142" y="58" font-size="11" text-anchor="end">VISUAL SYSTEMS · SOUND · CODE</text>
+  <text x="58" y="374" font-size="11" opacity=".72">DESIGNING DIGITAL THINGS WITH A POINT OF VIEW</text>
+  <text x="1142" y="374" font-size="11" text-anchor="end" opacity=".72">TRIVANDRUM / INDIA</text>
+</g>
+<g transform="translate(58 136)">
+  <text x="0" y="0" font-family="monospace" font-size="13" fill="#72f5e4" letter-spacing="4">DESIGNER  ×  CREATIVE TECHNOLOGIST</text>
+  <text x="-3" y="103" font-family="Arial,Helvetica,sans-serif" font-size="94" font-weight="800" letter-spacing="-5" fill="#f4f1ff">RAZAL<tspan fill="#72f5e4">.</tspan></text>
+  <text x="2" y="145" font-family="monospace" font-size="14" fill="#c1c8d8" letter-spacing="2">MAKING DIGITAL THINGS FEEL HUMAN.</text>
+</g>
+<!-- Soft coloured light behind the floating forms -->
+<g opacity=".8" filter="url(#glow)">
+  <ellipse cx="815" cy="190" rx="150" ry="112" fill="#7055e9"><animate attributeName="opacity" values=".55;.9;.55" dur="7s" repeatCount="indefinite"/></ellipse>
+  <ellipse cx="1020" cy="225" rx="128" ry="95" fill="#28c7d4"><animate attributeName="opacity" values=".35;.75;.35" dur="8s" repeatCount="indefinite"/></ellipse>
+</g>
+<!-- Floating glass-like organic forms -->
+<g transform="translate(790 192)">
+  <g>
+    <path d="M-94 -10 C-120 -70 -53 -119 4 -91 C48 -124 119 -76 102 -22 C133 32 76 95 22 79 C-31 117 -111 72 -94 -10Z" fill="url(#lav)" fill-opacity=".88" stroke="#e8d7ff" stroke-opacity=".72" stroke-width="2"/>
+    <path d="M-73 -27 C-47 -76 7 -88 38 -52 C15 -59 -15 -35 -18 -7 C-30 23 -63 20 -73 -27Z" fill="url(#shine)" opacity=".65"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 10 -14; 0 0" dur="8s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" additive="sum" type="rotate" values="-7;5;-7" dur="12s" repeatCount="indefinite"/>
   </g>
-  <g transform="translate(56 112)">
-    <text x="0" y="0" fill="#72f5e4" font-family="monospace" font-size="13" letter-spacing="4">DESIGNER / CREATIVE TECHNOLOGIST</text>
-    <text x="-4" y="105" fill="#f1f5f7" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="800" letter-spacing="-5">RAZAL</text>
-    <text x="0" y="180" fill="#f1f5f7" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="800" letter-spacing="-5">RIYAD<tspan fill="#72f5e4">.</tspan></text>
-    <text x="4" y="224" fill="#a9bdcb" font-family="monospace" font-size="14" letter-spacing="2">MAKING DIGITAL THINGS FEEL HUMAN.</text>
+</g>
+<g transform="translate(1010 205)">
+  <g>
+    <path d="M-76 -7 C-93 -57 -38 -100 12 -77 C54 -96 104 -50 84 -4 C109 42 57 88 13 69 C-33 97 -91 52 -76 -7Z" fill="url(#blue)" fill-opacity=".9" stroke="#c6f8ff" stroke-opacity=".7" stroke-width="2"/>
+    <path d="M-57 -28 C-28 -68 19 -69 43 -37 C17 -46 -11 -23 -14 0 C-28 24 -52 5 -57 -28Z" fill="url(#shine)" opacity=".7"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;-12 13;0 0" dur="9s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" additive="sum" type="rotate" values="5;-6;5" dur="13s" repeatCount="indefinite"/>
   </g>
-  <g transform="translate(740 82)">
-    <circle cx="180" cy="120" r="142" fill="#72f5e4" opacity=".035"/>
-    <circle cx="180" cy="120" r="112" fill="none" stroke="#72f5e4" stroke-opacity=".25" stroke-dasharray="2 8"/>
-    <circle cx="180" cy="120" r="88" fill="none" stroke="#b7a2ff" stroke-opacity=".35"/>
-    <path d="M0 120H360" stroke="#72f5e4" stroke-opacity=".16"/>
-    <path d="M180 0V240" stroke="#72f5e4" stroke-opacity=".16"/>
-    <path d="M-4 120 C20 120 22 120 34 120 S48 80 60 120 S76 158 88 120 S104 24 118 120 S136 190 148 120 S164 64 178 120 S194 148 208 120 S226 42 240 120 S256 172 270 120 S290 92 304 120 S328 120 364 120" fill="none" stroke="#72f5e4" stroke-width="3" filter="url(#glow)"/>
-    <path d="M-4 120 C20 120 22 120 34 120 S48 80 60 120 S76 158 88 120 S104 24 118 120 S136 190 148 120 S164 64 178 120 S194 148 208 120 S226 42 240 120 S256 172 270 120 S290 92 304 120 S328 120 364 120" fill="none" stroke="#d6fff8" stroke-width="1"/>
-    <g fill="#72f5e4" font-family="monospace" font-size="10" letter-spacing="2"><text x="180" y="278" text-anchor="middle">SIGNAL / 001</text></g>
+</g>
+<g transform="translate(900 300)">
+  <g>
+    <path d="M-56 -5 C-73 -45 -31 -78 8 -61 C42 -79 79 -40 62 -3 C81 31 43 69 8 53 C-26 76 -69 40 -56 -5Z" fill="url(#pink)" fill-opacity=".86" stroke="#ffd8f0" stroke-opacity=".65" stroke-width="2"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;8 -11;0 0" dur="7.5s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" additive="sum" type="rotate" values="-5;8;-5" dur="11s" repeatCount="indefinite"/>
   </g>
-  <rect width="1200" height="420" rx="24" fill="url(#scan)"/>
-  <rect x="1" y="1" width="1198" height="418" rx="23" fill="none" stroke="#b8d1df" stroke-opacity=".25"/>
+</g>
+<!-- Orbiting accents -->
+<g fill="none" stroke="#b8a6ff" stroke-opacity=".55">
+  <ellipse cx="900" cy="207" rx="245" ry="132" stroke-dasharray="2 10"><animateTransform attributeName="transform" type="rotate" from="0 900 207" to="360 900 207" dur="38s" repeatCount="indefinite"/></ellipse>
+  <ellipse cx="900" cy="207" rx="200" ry="108" stroke="#72f5e4" stroke-opacity=".22" stroke-dasharray="1 13"><animateTransform attributeName="transform" type="rotate" from="360 900 207" to="0 900 207" dur="46s" repeatCount="indefinite"/></ellipse>
+</g>
+<g fill="#e7e4ff">
+  <circle cx="742" cy="91" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="1110" cy="118" r="2"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="1090" cy="315" r="3"><animate attributeName="opacity" values=".25;1;.25" dur="3.5s" repeatCount="indefinite"/></circle>
+  <circle cx="700" cy="280" r="2"><animate attributeName="opacity" values="1;.2;1" dur="5s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="1" y="1" width="1198" height="418" rx="23" fill="none" stroke="#c6d5ec" stroke-opacity=".22"/>
 </svg>
