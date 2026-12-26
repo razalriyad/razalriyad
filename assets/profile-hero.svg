@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Razal Riyad — Designer and Creative Technologist</title>
+  <desc id="desc">An experimental dark interface with cyan waveform, editorial typography, grid lines and CRT scanlines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d14"/><stop offset=".55" stop-color="#101a27"/><stop offset="1" stop-color="#11101c"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#72f5e4" stop-opacity=".08"/><stop offset=".48" stop-color="#72f5e4"/><stop offset="1" stop-color="#b7a2ff" stop-opacity=".15"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8da6b9" stroke-opacity=".11" stroke-width="1"/></pattern>
+    <pattern id="scan" width="3" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#fff" stroke-opacity=".035"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+  <path d="M0 330H1200M0 90H1200" stroke="#9ab4c8" stroke-opacity=".15"/>
+  <g fill="#a9bdcb" font-family="monospace" font-size="12" letter-spacing="2">
+    <text x="54" y="54">RR / PERSONAL SYSTEMS</text><text x="1146" y="54" text-anchor="end">INDEPENDENT PRACTICE — 2026</text>
+    <text x="54" y="382">DESIGN × TECHNOLOGY × SOUND</text><text x="1146" y="382" text-anchor="end">TRIVANDRUM / INDIA</text>
+  </g>
+  <g transform="translate(56 112)">
+    <text x="0" y="0" fill="#72f5e4" font-family="monospace" font-size="13" letter-spacing="4">DESIGNER / CREATIVE TECHNOLOGIST</text>
+    <text x="-4" y="105" fill="#f1f5f7" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="800" letter-spacing="-5">RAZAL</text>
+    <text x="0" y="180" fill="#f1f5f7" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="800" letter-spacing="-5">RIYAD<tspan fill="#72f5e4">.</tspan></text>
+    <text x="4" y="224" fill="#a9bdcb" font-family="monospace" font-size="14" letter-spacing="2">MAKING DIGITAL THINGS FEEL HUMAN.</text>
+  </g>
+  <g transform="translate(740 82)">
+    <circle cx="180" cy="120" r="142" fill="#72f5e4" opacity=".035"/>
+    <circle cx="180" cy="120" r="112" fill="none" stroke="#72f5e4" stroke-opacity=".25" stroke-dasharray="2 8"/>
+    <circle cx="180" cy="120" r="88" fill="none" stroke="#b7a2ff" stroke-opacity=".35"/>
+    <path d="M0 120H360" stroke="#72f5e4" stroke-opacity=".16"/>
+    <path d="M180 0V240" stroke="#72f5e4" stroke-opacity=".16"/>
+    <path d="M-4 120 C20 120 22 120 34 120 S48 80 60 120 S76 158 88 120 S104 24 118 120 S136 190 148 120 S164 64 178 120 S194 148 208 120 S226 42 240 120 S256 172 270 120 S290 92 304 120 S328 120 364 120" fill="none" stroke="#72f5e4" stroke-width="3" filter="url(#glow)"/>
+    <path d="M-4 120 C20 120 22 120 34 120 S48 80 60 120 S76 158 88 120 S104 24 118 120 S136 190 148 120 S164 64 178 120 S194 148 208 120 S226 42 240 120 S256 172 270 120 S290 92 304 120 S328 120 364 120" fill="none" stroke="#d6fff8" stroke-width="1"/>
+    <g fill="#72f5e4" font-family="monospace" font-size="10" letter-spacing="2"><text x="180" y="278" text-anchor="middle">SIGNAL / 001</text></g>
+  </g>
+  <rect width="1200" height="420" rx="24" fill="url(#scan)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="23" fill="none" stroke="#b8d1df" stroke-opacity=".25"/>
+</svg>
